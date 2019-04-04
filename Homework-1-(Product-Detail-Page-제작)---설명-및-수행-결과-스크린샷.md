@@ -11,8 +11,8 @@ viewProduct.jsp에서는 Model을 통해 전달된 Product객체를 "product.변
 제품의 이미지는 제품의 이름(product.name)과 같게 저장을하여 "/resources/images/${product.name}.jpg"로 이미지 경로를 얻어옵니다.<br><br>
 
 * 전체 수행 결과<br>
-1. admin 계정으로 로그인 한 경우
-결과 : 페이지의 메뉴 바에 AdminPage 항목이 보여지고 productInventory페이지에서 제품을 삭제/수정 가능합니다.<br><br>
+1. admin 계정(ADMIN 권한)으로 로그인 한 경우<br>
+결과 : ADMIN권한이기 때문에 페이지의 메뉴 바에 AdminPage 항목이 보여지고 productInventory페이지에서 제품을 삭제/수정 가능합니다.<br><br>
 URL : http://localhost:8080/HW1/login<br>
 ![image](https://user-images.githubusercontent.com/44288427/55541224-820c3c80-56ff-11e9-8029-44a5c5a05f57.png)<br>
 URL : http://localhost:8080/HW1/admin<br>
@@ -20,7 +20,19 @@ URL : http://localhost:8080/HW1/admin<br>
 URL : http://localhost:8080/HW1/productInventory<br>
 ![image](https://user-images.githubusercontent.com/44288427/55540733-884de900-56fe-11e9-9698-fd886bc92282.png)<br>
 URL : http://localhost:8080/HW1/productInventory/updateProduct/1<br>
-![image](https://user-images.githubusercontent.com/44288427/55540917-e1b61800-56fe-11e9-9d4c-af6e1e215b6a.png)<br>
+![image](https://user-images.githubusercontent.com/44288427/55540917-e1b61800-56fe-11e9-9d4c-af6e1e215b6a.png)<br><br>
+
+2. shhan계정(USER 권한)으로 로그인 한 경우<br>
+결과 : USER권한이므로 페이지의 메뉴 바에 AdminPage 항목이 보이지않습니다.<br><br>
+URL : http://localhost:8080/HW1/login<br>
+![image](https://user-images.githubusercontent.com/44288427/55541619-4aea5b00-5700-11e9-8b13-db5380b1848a.png)<br>
+URL : http://localhost:8080/HW1/<br>
+![image](https://user-images.githubusercontent.com/44288427/55541646-58074a00-5700-11e9-920d-a883df3366d1.png)<br><br>
+
+3. 성공적으로 로그아웃을 한 경우<br>
+결과 : 로그인 페이지로 넘어가고 파란색 글씨로 로그아웃을 성공적으로 했다는 문구가 뜹니다.
+![image](https://user-images.githubusercontent.com/44288427/55541823-bd5b3b00-5700-11e9-8d0a-709f5fb534bd.png)<br><br>
+
 
 1. 제품 목록 조회 페이지로 이동합니다.<br>
 결과 : 제품 목록이 표로 조회가 됩니다. 표의 맨 오른쪽에 제품 목록 상세페이지로 이동할 수 있는 버튼이 추가되었습니다.<br>
