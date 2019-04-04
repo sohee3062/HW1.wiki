@@ -2,7 +2,15 @@
 1692155 한소희<br>
 웹프레임워크2 HW1<br><br>
 
-수행 결과
+* 설명<br><br>
+제품 목록 조회 페이지인 product.jsp에서 표 오른쪽에 클릭시 상세설명 페이지로 가는 아이콘을 추가하였습니다.<br>
+제품 항목의 상세페이지 아이콘을 클릭하면 url이 "/viewProduct/${product.id}"로, 선택한 제품의 id(product.id)와 함께 controller에 넘어갑니다. controller에서는 이 url로 매핑한 viewProduct함수가 호출됩니다.<br>
+controller의 viewProduct함수에서 service를 호출하여 받아온 id로 Product객체를 받아와서 Model에 저장을 합니다.<br>
+마지막으로 viewProduct.jsp에 Model(Product 포함)을 전달합니다.<br>
+viewProduct.jsp에서는 Model을 통해 전달된 Product객체를 "product.변수이름"으로 조회하여 원하는 정보를 표시합니다.<br>
+제품의 이미지는 제품의 이름(product.name)과 같게 저장을하여 "/resources/images/${product.name}.jpg"로 이미지 경로를 얻어옵니다.<br><br>
+
+* 수행 결과<br>
 1. 제품 목록 조회 페이지로 이동합니다.<br>
 결과 : 제품 목록이 표로 조회가 됩니다. 표의 맨 오른쪽에 제품 목록 상세페이지로 이동할 수 있는 버튼이 추가되었습니다.<br>
 
