@@ -2,7 +2,7 @@
 1692155 한소희<br>
 웹프레임워크2 HW1<br><br>
 
-* 설명<br><br>
+* detail page 추가 부분 설명<br><br>
 제품 목록 조회 페이지인 product.jsp에서 표 오른쪽에 클릭시 상세설명 페이지로 가는 아이콘을 추가하였습니다.<br>
 제품 항목의 상세페이지 아이콘을 클릭하면 url이 "/viewProduct/${product.id}"로, 선택한 제품의 id(product.id)와 함께 controller에 넘어갑니다. controller에서는 이 url로 매핑한 viewProduct함수가 호출됩니다.<br>
 controller의 viewProduct함수에서 service를 호출하여 받아온 id로 Product객체를 받아와서 Model에 저장을 합니다.<br>
@@ -10,7 +10,18 @@ controller의 viewProduct함수에서 service를 호출하여 받아온 id로 Pr
 viewProduct.jsp에서는 Model을 통해 전달된 Product객체를 "product.변수이름"으로 조회하여 원하는 정보를 표시합니다.<br>
 제품의 이미지는 제품의 이름(product.name)과 같게 저장을하여 "/resources/images/${product.name}.jpg"로 이미지 경로를 얻어옵니다.<br><br>
 
-* 수행 결과<br>
+* 전체 수행 결과<br>
+1. admin 계정으로 로그인 한 경우
+결과 : 페이지의 메뉴 바에 AdminPage 항목이 보여지고 productInventory페이지에서 제품을 삭제/수정 가능합니다.<br><br>
+URL : http://localhost:8080/HW1/login<br>
+![image](https://user-images.githubusercontent.com/44288427/55541224-820c3c80-56ff-11e9-8029-44a5c5a05f57.png)<br>
+URL : http://localhost:8080/HW1/admin<br>
+![image](https://user-images.githubusercontent.com/44288427/55540725-86842580-56fe-11e9-9464-7557e625bc61.png)<br>
+URL : http://localhost:8080/HW1/productInventory<br>
+![image](https://user-images.githubusercontent.com/44288427/55540733-884de900-56fe-11e9-9698-fd886bc92282.png)<br>
+URL : http://localhost:8080/HW1/productInventory/updateProduct/1<br>
+![image](https://user-images.githubusercontent.com/44288427/55540917-e1b61800-56fe-11e9-9d4c-af6e1e215b6a.png)<br>
+
 1. 제품 목록 조회 페이지로 이동합니다.<br>
 결과 : 제품 목록이 표로 조회가 됩니다. 표의 맨 오른쪽에 제품 목록 상세페이지로 이동할 수 있는 버튼이 추가되었습니다.<br>
 
